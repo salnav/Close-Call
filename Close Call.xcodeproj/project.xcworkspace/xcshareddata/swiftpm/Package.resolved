@@ -1,0 +1,24 @@
+{
+  "originHash" : "870febbd2fc27920bbdb30fff3d4132d175a0b5800f63b02fca1e15a81589332",
+  "pins" : [
+    {
+      "identity" : "asyncqueue",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/salnav/AsyncQueue.git",
+      "state" : {
+        "revision" : "23ae6118b43dc090b67239b1fe44cdc0496b337f",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "swiftlintplugins",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SimplyDanny/SwiftLintPlugins",
+      "state" : {
+        "revision" : "ecafb5b056cb7995324f0d310a61f30661d00cad",
+        "version" : "0.62.2"
+      }
+    }
+  ],
+  "version" : 3
+}

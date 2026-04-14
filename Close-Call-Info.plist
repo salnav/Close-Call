@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>processing</string>
+		<string>voip</string>
+		<string>fetch</string>
+	</array>
+	<key>WiFiAwareServices</key>
+	<dict>
+		<key>_vid-call._udp</key>
+		<dict>
+			<key>Publishable</key>
+			<dict>
+				<key>New item</key>
+				<string></string>
+			</dict>
+			<key>Subscribable</key>
+			<dict/>
+		</dict>
+	</dict>
+</dict>
+</plist>
