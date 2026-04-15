@@ -70,7 +70,9 @@ extension RTPDepacketizer {
     private func processAudioPacket(_ packet: Data, header: RTPHeader) async {
         switch phase {
         case .warmingUp(let packetsReceived):
-            await forwardAudioPacket(packet, header: header)
+            if packetsReceived == 0 {
+                await forwardAudioPacket(packet, header: header)
+            }
             guard packetsReceived > warmupCount else {
                 phase = .warmingUp(packetsReceived: packetsReceived + 1)
                 return
@@ -78,6 +80,7 @@ extension RTPDepacketizer {
             phase = .paused(since: .now)
         case .paused(let pauseTime):
             guard .now - pauseTime >= pauseDuration else { return }
+            audioQueue.flush()
             phase = .normal
         case .normal:
             await forwardAudioPacket(packet, header: header)
