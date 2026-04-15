@@ -204,6 +204,7 @@ extension StreamingService: ConnectionServiceDelegate {
         if !hasReceivedMedia {
             state = .streaming(mode: mode, hasReceivedMedia: true)
             await delegate?.streamDidStart()
+            return
         }
         guard let audioFrame = await decoder.decodeAudio(audioData) else {
             Logger.streaming.error("Failed to decode audio")
